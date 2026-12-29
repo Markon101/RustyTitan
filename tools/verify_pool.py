@@ -6,6 +6,10 @@ self-contained workspaces, cached registry dependencies and independent tests.
 """
 
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
+import fcntl
+import hashlib
+import queue
 import json
 import os
 from pathlib import Path
@@ -125,9 +129,38 @@ def _check(case, tree, target, executable):
                 worker=target.name)
 
 
+@contextmanager
+def _slot(root, out, tree, index, warm):
+    """One owner across processes. A busy slot falls back to private builds."""
+    private = out / f"worker-{index}"
+    if not warm:
+        yield private, "private"
+        return
+    # Namespace persistent caches by checkout and dependency declarations.
+    # Cargo still validates its own fingerprints. No test result is persisted.
+    key = hashlib.sha256(os.fsencode(root.resolve()))
+    for path, data in sorted(tree.items()):
+        if Path(path).name in ("Cargo.toml", "Cargo.lock") or path.startswith(".cargo/"):
+            key.update(path.encode() + b"\0" + hashlib.sha256(data).digest())
+    slots = Path(__file__).resolve().parents[1] / "target/shuttle-cache" / key.hexdigest()
+    if slots.resolve() != slots:
+        raise ValueError("refusing redirected cache directory")
+    slots.mkdir(parents=True, exist_ok=True)
+    with (slots / f"slot-{index}.lock").open("a") as lock:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            yield private, "busy-private"
+            return
+        target = slots / f"worker-{index}"
+        if target.is_symlink():
+            raise ValueError("refusing symlinked Cargo cache")
+        yield target, "existing" if target.exists() else "new"
+
+
 def verify(
     root: Path, snapshots: dict[str, dict[str, bytes]], out: Path, jobs: int,
-    executable: set[str] | frozenset[str] = frozenset()
+    executable: set[str] | frozenset[str] = frozenset(), warm: bool = False
 ) -> dict:
     """Test full tracked trees once each in a fresh private output directory.
 
@@ -153,13 +186,20 @@ def verify(
     tasks = list(enumerate(seen.values()))
     count = min(jobs, len(tasks))
 
+    pending = queue.SimpleQueue()
+    for task in tasks:
+        pending.put(task)
+
     def worker(index):
-        # One loop owns this target for its lifetime. No clean can race a build.
-        target = out / f"worker-{index}"
-        return {
-            label: _check(out / f"case-{n}", snapshots[label], target, executable)
-            for n, label in tasks[index::count]
-        }
+        done = {}
+        with _slot(root, out, next(iter(snapshots.values())), index, warm) as (target, slot):
+            while True:
+                try:
+                    n, label = pending.get_nowait()
+                except queue.Empty:
+                    return done
+                result = _check(out / f"case-{n}", snapshots[label], target, executable)
+                done[label] = dict(result, slot=slot)
 
     checks = {}
     with ThreadPoolExecutor(max_workers=count) as pool:

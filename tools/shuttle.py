@@ -175,7 +175,7 @@ def patch(snap, updated):
     return "".join(parts)
 
 
-def run_plan(snap, chunks, plan, threads, mode, jobs):
+def run_plan(snap, chunks, plan, threads, mode, jobs, warm=False):
     changes = edits(snap, chunks, plan)
     updated = assemble(snap, chunks, changes, threads)
     report = dict(v=1, base=snap.base, scope=mode, changes=[e["id"] for e in changes],
@@ -194,9 +194,10 @@ def run_plan(snap, chunks, plan, threads, mode, jobs):
     out = Path(tempfile.mkdtemp(prefix="rusty-shuttle-"))
     report["out"] = str(out)
     report["jobs"] = jobs
+    report["warm"] = warm
     (out / "review.diff").write_text(patch(snap, updated), encoding="utf-8")
     (out / "plan.json").write_text(json.dumps(plan), encoding="utf-8")
-    checks = verify(snap.root, trees, out, jobs, snap.executable)
+    checks = verify(snap.root, trees, out, jobs, snap.executable, warm)
     # Keep raw evidence and source snapshots, release only our own object caches.
     for worker in out.glob("worker-*"):
         shutil.rmtree(worker)
@@ -219,6 +220,7 @@ def main():
     test = commands.add_parser("verify", help="execute trusted code in private copies")
     test.add_argument("plan", type=Path)
     test.add_argument("--jobs", type=int, choices=range(1, 5), default=2)
+    test.add_argument("--warm", action="store_true", help="keep per-worker dependency artifacts")
     test.add_argument("--mode", choices=["each", "joined"], default="each")
     args = cli.parse_args()
     snap = snapshot(args.root)
@@ -229,7 +231,7 @@ def main():
         return packet(snap, chunks, args.chunk)
     require(args.plan.stat().st_size <= 8 * MIB, "plan exceeds 8 MiB")
     return run_plan(snap, chunks, json.loads(args.plan.read_bytes()), args.threads,
-                    getattr(args, "mode", "preview"), getattr(args, "jobs", 1))
+                    getattr(args, "mode", "preview"), getattr(args, "jobs", 1), getattr(args, "warm", False))
 
 
 if __name__ == "__main__":

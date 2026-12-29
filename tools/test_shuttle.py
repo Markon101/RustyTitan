@@ -89,6 +89,19 @@ class Coordination(unittest.TestCase):
         self.assertTrue(report["stale"])
         self.assertFalse(report["ok"])
 
+    def test_busy_dependency_slot_falls_back_without_waiting(self):
+        import verify_pool
+
+        # Use a synthetic cache location to avoid polluting the real cache.
+        from unittest.mock import patch
+        root = self.snap.root
+        with patch.object(verify_pool, "__file__", str(root / "tools/verify_pool.py")):
+            with verify_pool._slot(root, root, self.snap.tree, 0, True) as (target, status):
+                self.assertEqual(status, "new")
+                with verify_pool._slot(root, root, self.snap.tree, 0, True) as (other, status):
+                    self.assertEqual(status, "busy-private")
+                    self.assertNotEqual(target, other)
+
     def test_utf8_ranges_and_order_independent_plan(self):
         a, b = self.plan["changes"]
         packet = shuttle.packet(self.snap, self.chunks, b["chunk"])
