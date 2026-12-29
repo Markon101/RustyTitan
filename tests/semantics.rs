@@ -115,3 +115,24 @@ fn long_chains_are_iterative_and_bounded() {
         "size"
     );
 }
+
+#[test]
+fn disjoint_edits_can_interfere_at_a_shared_observer() {
+    // Each proposal preserves main on its own. Accepting two green trials
+    // without rechecking their union would miss this interaction.
+    let base = Program::compile("x = 0\ny = 0\nmain = x * y").unwrap();
+    let a = base.trial("x = 1\ny = 0\nmain = x * y").unwrap();
+    let b = base.trial("x = 0\ny = 1\nmain = x * y").unwrap();
+    assert!(a.witness.is_none() && b.witness.is_none());
+    assert!(a.edited.is_disjoint(&b.edited));
+    assert!(!a.affected.is_disjoint(&b.affected));
+    let merged = base.fresh_trial("x = 1\ny = 1\nmain = x * y").unwrap();
+    assert_eq!(
+        merged.witness,
+        Some(Witness {
+            step: 0,
+            before: Value::Int(0),
+            after: Value::Int(1)
+        })
+    );
+}
