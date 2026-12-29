@@ -24,3 +24,5 @@ path = "src/main.rs"
 # Borrow the original velocity tokens in the optional BangerLab adapter.
 [dev-dependencies]
 serde_json = { version = "1", features = ["raw_value"] }
+syn = { version = "2", features = ["full"] }
+proc-macro2 = { version = "1", features = ["span-locations"] }
