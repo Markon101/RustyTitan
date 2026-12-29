@@ -1,0 +1,4 @@
+# A strong beat and three progressively softer shadows
+phase = step % 4
+fade = phase * 12
+main = 8 - fade

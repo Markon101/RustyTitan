@@ -1,0 +1,4 @@
+# Soften only step 15. Does a note actually start there?
+next = step + 1
+wrapped = next % 16
+main = wrapped - next

@@ -20,3 +20,7 @@ missing_docs = "warn"
 [[bin]]
 name = "titan"
 path = "src/main.rs"
+
+# Borrow the original velocity tokens in the optional BangerLab adapter.
+[dev-dependencies]
+serde_json = { version = "1", features = ["raw_value"] }
