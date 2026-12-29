@@ -98,3 +98,27 @@ fn bad_path_bytes_are_reported() {
     let reply: Value = serde_json::from_slice(&out.stdout).unwrap();
     assert_eq!(reply["error"]["code"], "usage");
 }
+
+#[test]
+fn explanations_are_scoped_to_a_single_observation() {
+    let why =
+        |name: &str, step: usize| json!({"id":42,"op":"why","name":name,"step":step}).to_string();
+    let replies = session(&[
+        why("bongo", 0),
+        why("main", 16),
+        why("main", 3),
+        why("period", 0),
+    ]);
+    assert_eq!(replies[0]["error"]["code"], "unknown");
+    assert_eq!(replies[1]["error"]["code"], "step");
+    let rows = replies[2]["result"]["rows"].as_array().unwrap();
+    assert_eq!(
+        rows.iter()
+            .map(|r| r["name"].as_str().unwrap())
+            .collect::<Vec<_>>(),
+        ["period", "phase", "kick", "main"]
+    );
+    assert_eq!(rows[1]["value"], 3);
+    assert_eq!(rows[3]["value"], false);
+    assert_eq!(replies[3]["result"]["rows"].as_array().unwrap().len(), 1);
+}

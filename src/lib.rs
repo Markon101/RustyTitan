@@ -177,6 +177,35 @@ impl Program {
         )
     }
 
+    /// Explain a single observation in dependency order. Unrelated definitions
+    /// and observations at other steps are left out of the reply.
+    pub fn why(&self, root: &str, step: usize) -> Result<Json, Diagnostic> {
+        if step >= STEPS {
+            return Err(Diagnostic::new("step", "expected a step from 0 through 15"));
+        }
+        if !self.graph.contains_key(root) {
+            return Err(Diagnostic::new(
+                "unknown",
+                "no such definition in this base",
+            ));
+        }
+        // Every user comes after its inputs. In reverse, all users have
+        // nominated their inputs before we decide whether to emit a row.
+        let mut needed = BTreeSet::from([root]);
+        let mut rows = Vec::new();
+        for name in self.order.iter().rev() {
+            if needed.contains(name.as_str()) {
+                let binding = &self.graph[name];
+                needed.extend(binding.deps.iter().map(String::as_str));
+                rows.push(json!({
+                    "name": name, "expr": binding.expr, "value": self.tables[name][step]
+                }));
+            }
+        }
+        rows.reverse();
+        Ok(json!({"step":step, "rows":rows}))
+    }
+
     /// Check a full replacement against this snapshot, leaving it intact.
     pub fn trial(&self, source: &str) -> Result<Trial, Diagnostic> {
         self.compare(source, Some(self))

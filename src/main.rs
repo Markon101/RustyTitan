@@ -18,6 +18,11 @@ enum Request {
     Inspect {
         id: u64,
     },
+    Why {
+        id: u64,
+        name: String,
+        step: usize,
+    },
     Try {
         id: u64,
         base: String,
@@ -50,6 +55,7 @@ fn handle(program: &Program, frame: &[u8]) -> Value {
     let (id, result) = match serde_json::from_slice(frame) {
         Ok(Request::Run { id }) => (id, Ok(json!(program.output()))),
         Ok(Request::Inspect { id }) => (id, Ok(program.inspect())),
+        Ok(Request::Why { id, name, step }) => (id, program.why(&name, step).map_err(|e| json!(e))),
         Ok(Request::Try { id, base, source }) => (
             id,
             if base == program.revision() {
