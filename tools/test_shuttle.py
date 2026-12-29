@@ -57,6 +57,22 @@ class Coordination(unittest.TestCase):
         self.assertEqual(report["unique_trees"], 2)
         self.assertEqual(report["checks"]["merged"]["log"], report["checks"]["edit.n0"]["log"])
 
+    def test_renaming_a_passing_test_cannot_silently_replace_coverage(self):
+        # Renaming a top-level item is already blocked by syntax checks.
+        # An inline module can conceal a one-for-one test replacement.
+        path = self.snap.root / "src/lib.rs"
+        path.write_text("mod suite { #[test] fn harmony() {} }")
+        self.snap = shuttle.snapshot(self.snap.root)
+        self.chunks = shuttle.index(self.snap, 1)
+        self.plan["base"] = self.snap.base
+        self.plan["changes"] = [dict(id="swap", chunk="src/lib.rs#suite", reads=[],
+                                      source="mod suite { #[test] fn renamed() {} }")]
+        report = self.check("joined")
+        self.assertFalse(report["verified"])
+        self.assertTrue(report["checks"]["base"]["ok"], report)
+        self.assertEqual(report["checks"]["merged"]["phase"], "evidence")
+        self.assertIn("harmony", report["checks"]["merged"]["diagnostic"])
+
     def test_stale_and_ambiguous_edits_stop_before_cargo(self):
         a, b = self.plan["changes"]
         a["reads"] = [b["chunk"]]

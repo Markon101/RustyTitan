@@ -5,6 +5,7 @@ permissions. Offline mode only constrains Cargo's dependency resolution. Use
 self-contained workspaces, cached registry dependencies and independent tests.
 """
 
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 import fcntl
@@ -82,8 +83,28 @@ def _packages(source, target, log):
             or Path(data.get("build_directory", target)).resolve() != target):
         raise ValueError("unexpected Cargo workspace or artifact directory")
     names = [package["name"] for package in data["packages"]]
+    members = {Path(p["manifest_path"]).parent.resolve() for p in data["packages"]}
+    for package in data["packages"]:
+        for dep in package["dependencies"]:
+            if dep.get("path") and Path(dep["path"]).resolve() not in members:
+                raise ValueError("path dependencies must be workspace members")
     if not names:
         raise ValueError("empty Cargo workspace")
+    return names
+
+
+def _passed_tests(path):
+    """Collect successful libtest names per harness, ignoring doctest line shifts."""
+    names = Counter()
+    harness = ""
+    with path.open("rb") as log:
+        for raw in log:
+            line = raw.decode(errors="replace").strip()
+            if line.startswith(("Running ", "Doc-tests ")):
+                harness = line.split(" (", 1)[0]
+            if line.startswith("test ") and line.endswith(" ... ok"):
+                name = re.sub(r"\(line [0-9]+\)", "(line)", line[5:-7])
+                names[harness + " / " + name] += 1
     return names
 
 
@@ -205,6 +226,16 @@ def verify(
     with ThreadPoolExecutor(max_workers=count) as pool:
         for batch in pool.map(worker, range(count)):
             checks.update(batch)
+    if "base" in checks and checks["base"]["ok"]:
+        required = _passed_tests(Path(checks["base"]["log"]))
+        for result in checks.values():
+            if not result["ok"]:
+                continue
+            actual = _passed_tests(Path(result["log"]))
+            missing = required - actual
+            if missing or sum(actual.values()) != result["passed"]:
+                reason = f"lost passing test: {next(iter(missing))}" if missing else "unrecognized libtest output"
+                result.update(ok=False, phase="evidence", diagnostic=reason[:700])
     return {
         label: dict(checks[owner], reused_from=owner if label != owner else None)
         for label, owner in owners.items()
