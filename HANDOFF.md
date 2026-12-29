@@ -12,7 +12,29 @@ python3 examples/audition.py
 cargo test --locked --offline -j 2
 ```
 
-## What to trust
+## Latest work · start here for concurrency
+
+```sh
+cargo build --locked --offline --example rust_chunks -j 2
+python3 tools/shuttle.py show 'src/lib.rs#Program::compare'
+python3 tools/test_shuttle.py -v
+```
+
+- [Shuttle](docs/shuttle.md) has a runnable two-packet rehearsal.
+  It handled two actual compiler patches in a368b99. A test demonstrates
+  passing individual changes breaking their merge. Read the
+  [scope and results](experiments/shuttle.md) before quoting any latency.
+  Nine Python checks, 20 Rust target tests plus one doctest in each profile,
+  formatting and Clippy passed. Keep trusted worker caches separate.
+- [Backbeat](experiments/backbeat.md) validated edits on 157 saved score files.
+  BangerLab stayed clean. The local full Prism Relay FLAC pair and 10 s Orbit
+  excerpts are under listening/Backbeat-01. Untracked renders are in
+  target/backbeat-dPTBQw. The edited score is pulse.json there.
+- Next compare joint-first scheduling with checking each candidate first on
+  real conflicting requests. Measure time to first actionable failure and
+  accepted changes per agent-hour. Keep an independent test oracle.
+
+## First session evidence
 
 - On this SM-S938U the release CLI checked, ran, inspected and compared
   [Moon Boots](examples/moon.ti). The stdio demo recovered a witness at
@@ -31,11 +53,11 @@ cargo test --locked --offline -j 2
   checker validates all definitions. Successful comparison covers main's
   typed values across 16 steps. See [protocol](docs/protocol.md).
 
-## Best next hour
+## Parallel research track
 
 Build the offline grader and decoys for [The Alibi](docs/evidence.md)
 before involving a model. Use the two-edit interference case in
 [semantic tests](tests/semantics.rs) as a control. A second contributor
 can generate fan-out graphs for [Fireflies](docs/roadmap.md). Preserve the
-fresh path. Keep audio integration on paper until an isolated block kernel
+fresh path. Keep real-time DSP integration on paper until an isolated block kernel
 and its effect checks exist. No neighboring project needs to change.

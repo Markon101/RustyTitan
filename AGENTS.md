@@ -27,8 +27,12 @@ No publishing or remote creation without the owner's approval.
 ```sh
 cargo fmt --all -- --check
 cargo clippy --locked --offline --all-targets -- -D warnings
-cargo test --locked --offline -j 2
-cargo test --locked --offline --release -j 2
+cargo test --locked --offline -j 2 --all-targets
+cargo test --locked --offline -j 2 --doc
+cargo test --locked --offline --release -j 2 --all-targets
+cargo test --locked --offline --release -j 2 --doc
+cargo build --locked --offline --example rust_chunks -j 2
+python3 tools/test_shuttle.py -v
 cargo build --locked --offline --release -j 2
 python3 examples/audition.py
 git diff --check
@@ -40,6 +44,16 @@ Keep build artifacts under target. Use the Rust tests for ordinary changes.
 Run measurements separately under suitable conditions, respecting any hold.
 Check available memory, disk, foreground, effective CPUs and competing work.
 Don't change priority or terminate processes to improve a result.
+
+## Concurrent edits
+
+See [Shuttle](docs/shuttle.md) before splitting a task. Use named packets,
+pin a common base, declare cross-item reads and review the resulting patch.
+Use each mode when individual pass/fail evidence matters. Keep the merged
+check. Treat native Cargo verification as trusted execution. Never infer
+coverage from a passing test name. Keep local score derivatives and audio
+out of Git. The [Backbeat](experiments/backbeat.md) example reads a sibling
+score and writes only to a fresh destination you specify.
 
 ## Evidence etiquette
 

@@ -8,6 +8,15 @@ The first instrument is **Moon Boots**, a sixteen-step pattern. You can
 propose a change, find the first beat it disturbs and ask for the calculation
 behind that beat. Every proposal disappears after the reply.
 
+## Two working experiments beyond the language
+
+- **[Shuttle](docs/shuttle.md)** divides Rust files into item-sized work
+  packets, checks concurrent proposals in separate Cargo builds and tests
+  their merge. [See the phone measurements](experiments/shuttle.md).
+- **[Backbeat](experiments/backbeat.md)** projects Titan velocity changes
+  onto existing BangerLab scores. The Prism Relay experiment checks what
+  actually changes in both the score and the rendered stems.
+
 ## Take it for a spin
 
 From the project root, with an edition 2024 Rust toolchain and cached dependencies:
@@ -72,6 +81,6 @@ value at steps 0 through 15. A broken definition anywhere rejects a build.
 Working today on the development phone: a standalone front end, finite
 interpreter, immutable Rust library snapshots, JSON CLI and local stdio service.
 The compiler reparses and schedules whole files. It selectively reuses value
-tables. Native guest code, functions, audio rendering, model integration,
-formal proofs, persistent disk caches and accepted edits are future work.
+tables. Native guest code, guest functions, built-in audio rendering, model
+integration, formal proofs and on-disk Titan query caches are future work.
 This is a local research project with publishing disabled in Cargo.

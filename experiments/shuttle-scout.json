@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-28T21:37:00.197308-05:00",
+  "revision": "2b1446f9f64f3226f16686aa08378a73f2a3bf33",
+  "platform": "aarch64",
+  "kernel": "6.6.127-android15-8-p51d15ae-abogkiS938USQSEDZL3-4k",
+  "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05) (built from a source tarball)",
+  "base": "39b4cd08abccca7a4e504a6fffacc116535f8256087a004acc23382770b99172",
+  "count": 12,
+  "results": [
+    {
+      "mode": "each",
+      "jobs": 1,
+      "ns": 9286586559,
+      "unique_trees": 14,
+      "result": {
+        "src/lib.rs": "623b2b8215c546f198fbc09517b4754547221a17001cb6a07f5762507fad50e4"
+      },
+      "before": {
+        "cpu": 2,
+        "allowed": "0-7",
+        "groups": [
+          "4:cpuset:/top-app",
+          "2:cpu:/top-app"
+        ]
+      },
+      "after": {
+        "cpu": 3,
+        "allowed": "0-7",
+        "groups": [
+          "4:cpuset:/top-app",
+          "2:cpu:/top-app"
+        ]
+      },
+      "launches": [
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 0,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 1,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 1,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 0,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 0,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 4,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 0,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 0,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 1,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 1,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/foreground-boost",
+            "2:cpu:/foreground-boost"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/foreground-boost",
+            "2:cpu:/foreground-boost"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/foreground-boost",
+            "2:cpu:/foreground-boost"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/foreground-boost",
+            "2:cpu:/foreground-boost"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 4,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 0,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 1,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        }
+      ],
+      "checks": {
+        "base": {
+          "started_ns": 481337642748517,
+          "ended_ns": 481338613026173,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n1": {
+          "started_ns": 481338613128673,
+          "ended_ns": 481339338630547,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n2": {
+          "started_ns": 481339338708829,
+          "ended_ns": 481340027531276,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n3": {
+          "started_ns": 481340027577891,
+          "ended_ns": 481340760563984,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n4": {
+          "started_ns": 481340760611588,
+          "ended_ns": 481341474707109,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n5": {
+          "started_ns": 481341474762265,
+          "ended_ns": 481342075182525,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n6": {
+          "started_ns": 481342075228619,
+          "ended_ns": 481342725504140,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n7": {
+          "started_ns": 481342725544140,
+          "ended_ns": 481343358513775,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n8": {
+          "started_ns": 481343358553202,
+          "ended_ns": 481344041211952,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n9": {
+          "started_ns": 481344041263671,
+          "ended_ns": 481344591145545,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n10": {
+          "started_ns": 481344591167889,
+          "ended_ns": 481345087449139,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n11": {
+          "started_ns": 481345087483201,
+          "ended_ns": 481345590115649,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n12": {
+          "started_ns": 481345590149139,
+          "ended_ns": 481346221587680,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "merged": {
+          "started_ns": 481346221634711,
+          "ended_ns": 481346902639242,
+          "worker": "worker-0",
+          "passed": 1
+        }
+      }
+    },
+    {
+      "mode": "each",
+      "jobs": 4,
+      "ns": 2594754426,
+      "unique_trees": 14,
+      "result": {
+        "src/lib.rs": "623b2b8215c546f198fbc09517b4754547221a17001cb6a07f5762507fad50e4"
+      },
+      "before": {
+        "cpu": 3,
+        "allowed": "0-7",
+        "groups": [
+          "4:cpuset:/top-app",
+          "2:cpu:/top-app"
+        ]
+      },
+      "after": {
+        "cpu": 5,
+        "allowed": "0-7",
+        "groups": [
+          "4:cpuset:/top-app",
+          "2:cpu:/top-app"
+        ]
+      },
+      "launches": [
+        {
+          "cpu": 1,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 2,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 0,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 1,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 4,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 4,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 4,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 4,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 0,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 2,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 0,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 4,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 1,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 2,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 4,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 4,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        }
+      ],
+      "checks": {
+        "base": {
+          "started_ns": 481346926475961,
+          "ended_ns": 481348006897575,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n1": {
+          "started_ns": 481346926665961,
+          "ended_ns": 481348002209867,
+          "worker": "worker-1",
+          "passed": 1
+        },
+        "edit.n2": {
+          "started_ns": 481346926994555,
+          "ended_ns": 481347956303148,
+          "worker": "worker-2",
+          "passed": 1
+        },
+        "edit.n3": {
+          "started_ns": 481346927300857,
+          "ended_ns": 481347951858200,
+          "worker": "worker-3",
+          "passed": 1
+        },
+        "edit.n4": {
+          "started_ns": 481347951883773,
+          "ended_ns": 481348443995700,
+          "worker": "worker-3",
+          "passed": 1
+        },
+        "edit.n5": {
+          "started_ns": 481347956323148,
+          "ended_ns": 481348443727836,
+          "worker": "worker-2",
+          "passed": 1
+        },
+        "edit.n6": {
+          "started_ns": 481348002247992,
+          "ended_ns": 481348533094398,
+          "worker": "worker-1",
+          "passed": 1
+        },
+        "edit.n7": {
+          "started_ns": 481348006921638,
+          "ended_ns": 481348506711325,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n8": {
+          "started_ns": 481348443763825,
+          "ended_ns": 481348944941117,
+          "worker": "worker-2",
+          "passed": 1
+        },
+        "edit.n9": {
+          "started_ns": 481348444025856,
+          "ended_ns": 481348944592106,
+          "worker": "worker-3",
+          "passed": 1
+        },
+        "edit.n10": {
+          "started_ns": 481348506738148,
+          "ended_ns": 481349058857054,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "edit.n11": {
+          "started_ns": 481348533119450,
+          "ended_ns": 481349032872835,
+          "worker": "worker-1",
+          "passed": 1
+        },
+        "edit.n12": {
+          "started_ns": 481348944621012,
+          "ended_ns": 481349491905023,
+          "worker": "worker-3",
+          "passed": 1
+        },
+        "merged": {
+          "started_ns": 481348944954762,
+          "ended_ns": 481349476809762,
+          "worker": "worker-2",
+          "passed": 1
+        }
+      }
+    },
+    {
+      "mode": "joined",
+      "jobs": 2,
+      "ns": 956903229,
+      "unique_trees": 2,
+      "result": {
+        "src/lib.rs": "623b2b8215c546f198fbc09517b4754547221a17001cb6a07f5762507fad50e4"
+      },
+      "before": {
+        "cpu": 5,
+        "allowed": "0-7",
+        "groups": [
+          "4:cpuset:/top-app",
+          "2:cpu:/top-app"
+        ]
+      },
+      "after": {
+        "cpu": 0,
+        "allowed": "0-7",
+        "groups": [
+          "4:cpuset:/top-app",
+          "2:cpu:/top-app"
+        ]
+      },
+      "launches": [
+        {
+          "cpu": 0,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 5,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        },
+        {
+          "cpu": 3,
+          "allowed": "0-7",
+          "groups": [
+            "4:cpuset:/top-app",
+            "2:cpu:/top-app"
+          ]
+        }
+      ],
+      "checks": {
+        "base": {
+          "started_ns": 481349526889137,
+          "ended_ns": 481350455061324,
+          "worker": "worker-0",
+          "passed": 1
+        },
+        "merged": {
+          "started_ns": 481349527062835,
+          "ended_ns": 481350454619606,
+          "worker": "worker-1",
+          "passed": 1
+        }
+      }
+    }
+  ]
+}

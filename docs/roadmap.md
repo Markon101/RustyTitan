@@ -3,6 +3,13 @@
 Proposals, in suggested order. Before changing the language, write down the
 observation that would make the change a mistake.
 
+## Implemented footholds
+
+[Shuttle](shuttle.md) now supports concurrent **Rust** item replacements
+and base, individual and combined Cargo checks. The equivalent typed Titan
+editing interface remains open. [Backbeat](../experiments/backbeat.md) works
+on existing saved scores. Live changes to audio kernels remain research.
+
 ## 1 · The Alibi
 
 Can the step where a candidate first diverges, plus its base trace, improve

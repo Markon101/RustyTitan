@@ -1,0 +1,280 @@
+{
+  "review": {
+    "v": 1,
+    "base": "3e0664a53112209658d1479d5f70b759662182858b22e1d738bd749d96d417cd",
+    "scope": "each",
+    "changes": [
+      "diff",
+      "cycles"
+    ],
+    "changed_files": {
+      "src/lib.rs": "273cacdbcd7ac7d03384ac0c443a65ca661844f9838c54a82b0e09189b257274",
+      "src/eval.rs": "4a32c0ce148a743f7ac66467295c2b78891832ba05c3038f2eb7cd965a6714b7"
+    },
+    "jobs": 2,
+    "ok": true,
+    "verified": true,
+    "stale": false,
+    "checks": {
+      "base": {
+        "ok": true,
+        "log": "case-0/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481197478558570,
+        "ended_ns": 481223148646685,
+        "worker": "worker-0"
+      },
+      "edit.diff": {
+        "ok": true,
+        "log": "case-1/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481197478754820,
+        "ended_ns": 481223146025435,
+        "worker": "worker-1"
+      },
+      "edit.cycles": {
+        "ok": true,
+        "log": "case-2/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481223148729029,
+        "ended_ns": 481231419219495,
+        "worker": "worker-0"
+      },
+      "merged": {
+        "ok": true,
+        "log": "case-3/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481223146127102,
+        "ended_ns": 481231419753036,
+        "worker": "worker-1"
+      }
+    },
+    "unique_trees": 4
+  },
+  "first": {
+    "v": 1,
+    "base": "9451aa75be8f01f87104aaa95240130b895d6fb6d3509b6568049f6a67601079",
+    "scope": "joined",
+    "changes": [
+      "diff",
+      "cycles"
+    ],
+    "changed_files": {
+      "src/lib.rs": "273cacdbcd7ac7d03384ac0c443a65ca661844f9838c54a82b0e09189b257274",
+      "src/eval.rs": "4a32c0ce148a743f7ac66467295c2b78891832ba05c3038f2eb7cd965a6714b7"
+    },
+    "jobs": 2,
+    "warm": true,
+    "ok": true,
+    "verified": true,
+    "stale": false,
+    "checks": {
+      "base": {
+        "ok": true,
+        "log": "case-0/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481287779742130,
+        "ended_ns": 481312788336807,
+        "worker": "worker-0",
+        "slot": "new"
+      },
+      "merged": {
+        "ok": true,
+        "log": "case-1/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481287779866192,
+        "ended_ns": 481312839208682,
+        "worker": "worker-1",
+        "slot": "new"
+      }
+    },
+    "unique_trees": 2
+  },
+  "second": {
+    "v": 1,
+    "base": "9451aa75be8f01f87104aaa95240130b895d6fb6d3509b6568049f6a67601079",
+    "scope": "joined",
+    "changes": [
+      "diff",
+      "cycles"
+    ],
+    "changed_files": {
+      "src/lib.rs": "273cacdbcd7ac7d03384ac0c443a65ca661844f9838c54a82b0e09189b257274",
+      "src/eval.rs": "4a32c0ce148a743f7ac66467295c2b78891832ba05c3038f2eb7cd965a6714b7"
+    },
+    "jobs": 2,
+    "warm": true,
+    "ok": true,
+    "verified": true,
+    "stale": false,
+    "checks": {
+      "base": {
+        "ok": true,
+        "log": "case-0/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481313068927432,
+        "ended_ns": 481320772292065,
+        "worker": "worker-1",
+        "slot": "existing"
+      },
+      "merged": {
+        "ok": true,
+        "log": "case-1/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481313069413787,
+        "ended_ns": 481320768145815,
+        "worker": "worker-0",
+        "slot": "existing"
+      }
+    },
+    "unique_trees": 2
+  },
+  "last": {
+    "v": 1,
+    "base": "7e018fd224dbda0717034b85d7c0f54188463b555fc04fbfc759d6c995a5d5c7",
+    "scope": "each",
+    "changes": [
+      "p00",
+      "p01"
+    ],
+    "changed_files": {
+      "src/lib.rs": "ae8c933e50640814db92c8eaae0d732b59d1f336a5a0889c4c7e7ecd5f4e3f1b",
+      "src/eval.rs": "4a32c0ce148a743f7ac66467295c2b78891832ba05c3038f2eb7cd965a6714b7"
+    },
+    "jobs": 2,
+    "warm": true,
+    "ok": true,
+    "verified": true,
+    "stale": false,
+    "checks": {
+      "base": {
+        "ok": true,
+        "log": "case-0/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481429790120044,
+        "ended_ns": 481435663495823,
+        "worker": "worker-0",
+        "slot": "existing"
+      },
+      "edit.p00": {
+        "ok": true,
+        "log": "case-1/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481429790450930,
+        "ended_ns": 481435662137542,
+        "worker": "worker-1",
+        "slot": "existing"
+      },
+      "edit.p01": {
+        "ok": true,
+        "log": "case-2/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481435662216136,
+        "ended_ns": 481441727783790,
+        "worker": "worker-1",
+        "slot": "existing"
+      },
+      "merged": {
+        "ok": true,
+        "log": "case-3/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481435663546917,
+        "ended_ns": 481441726572800,
+        "worker": "worker-0",
+        "slot": "existing"
+      }
+    },
+    "unique_trees": 4
+  },
+  "latest": {
+    "v": 1,
+    "base": "ff073e7baeeff921a098c0d6f61772fc8f270532fb73a575b589fd0217a7407e",
+    "scope": "each",
+    "changes": [
+      "docs"
+    ],
+    "changed_files": {
+      "src/lib.rs": "489af3f1fd66e6f7198501d5b62e66c728e2779c97ee9779d7253d1d33c2a37d"
+    },
+    "jobs": 2,
+    "warm": true,
+    "ok": true,
+    "verified": true,
+    "stale": false,
+    "checks": {
+      "base": {
+        "ok": true,
+        "log": "case-0/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481493031177832,
+        "ended_ns": 481498898626580,
+        "worker": "worker-0",
+        "slot": "existing"
+      },
+      "edit.docs": {
+        "ok": true,
+        "log": "case-1/cargo.log",
+        "diagnostic": "",
+        "reused_from": null,
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481493031714499,
+        "ended_ns": 481498794972205,
+        "worker": "worker-1",
+        "slot": "existing"
+      },
+      "merged": {
+        "ok": true,
+        "log": "case-1/cargo.log",
+        "diagnostic": "",
+        "reused_from": "edit.docs",
+        "passed": 21,
+        "phase": "passed",
+        "started_ns": 481493031714499,
+        "ended_ns": 481498794972205,
+        "worker": "worker-1",
+        "slot": "existing"
+      }
+    },
+    "unique_trees": 2
+  }
+}
