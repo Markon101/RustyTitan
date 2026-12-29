@@ -1,8 +1,9 @@
 # RustyTitan · 2026-12-28
 
-**Start here.** Local repository at `~/projects/RustyTitan`, branch main.
-Package rusty-titan, library rusty_titan, executable titan. No remote.
-Read [AGENTS.md](AGENTS.md) and [the README](README.md). Quick replay from Termux:
+**Start here.** [Markon101/RustyTitan](https://github.com/Markon101/RustyTitan)
+uses branch `main`. Package `rusty-titan`, library `rusty_titan`, executable `titan`.
+Start with the [README](README.md) for a fresh clone and read
+[AGENTS.md](AGENTS.md) before editing. Quick replay on the development phone:
 
 ```sh
 cd ~/projects/RustyTitan
@@ -27,9 +28,9 @@ python3 tools/test_shuttle.py -v
   Nine Python checks, 20 Rust target tests plus one doctest in each profile,
   formatting and Clippy passed. Keep trusted worker caches separate.
 - [Backbeat](experiments/backbeat.md) validated edits on 157 saved score files.
-  BangerLab stayed clean. The local full Prism Relay FLAC pair and 10 s Orbit
-  excerpts are under listening/Backbeat-01. Untracked renders are in
-  target/backbeat-dPTBQw. The edited score is pulse.json there.
+  BangerLab stayed clean. The original development phone holds the local
+  FLAC pair and Orbit excerpts under listening/Backbeat-01. Audio, scores
+  and build outputs are excluded from the public checkout.
 - Next compare joint-first scheduling with checking each candidate first on
   real conflicting requests. Measure time to first actionable failure and
   accepted changes per agent-hour. Keep an independent test oracle.

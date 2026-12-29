@@ -65,4 +65,5 @@ specifications, training data or models.
 Local Cargo metadata reports MIT OR Apache-2.0 for serde, serde_json and sha2.
 The locked graph includes Unicode-3.0 obligations via unicode-ident. Review
 transitive notices before distribution with `cargo metadata --locked --offline`.
-The owner hasn't chosen a distribution license for RustyTitan. Keep it local.
+RustyTitan has no project license yet. The dependency licenses above apply
+to their respective components.

@@ -14,25 +14,29 @@ behind that beat. Every proposal disappears after the reply.
   packets, checks concurrent proposals in separate Cargo builds and tests
   their merge. [See the phone measurements](experiments/shuttle.md).
 - **[Backbeat](experiments/backbeat.md)** projects Titan velocity changes
-  onto existing BangerLab scores. The Prism Relay experiment checks what
-  actually changes in both the score and the rendered stems.
+  onto existing BangerLab scores. Replaying the Prism Relay study requires
+  a separate BangerLab checkout and score. The compiler examples below
+  are self-contained.
 
 ## Take it for a spin
 
-From the project root, with an edition 2024 Rust toolchain and cached dependencies:
+Start with Git and a current stable Rust toolchain with Cargo. The first
+build fetches the dependencies pinned in `Cargo.lock`.
 
 ```sh
-cargo build --release --locked --offline -j 2
+git clone https://github.com/Markon101/RustyTitan.git
+cd RustyTitan
+cargo build --release --locked -j 2
 ./target/release/titan check examples/moon.ti
 ./target/release/titan run examples/moon.ti
 ./target/release/titan compare examples/moon.ti examples/twins.ti
 ./target/release/titan compare examples/moon.ti examples/waltz.ti
-python3 examples/audition.py
 ```
 
-On a fresh desktop, omit `--offline` to let Cargo fetch the locked crates.
-Python is optional for the demonstration client and the measurement harness.
+With a populated Cargo cache, add `--offline` to the build command.
 The compiler runs without a model, a network connection or a daemon.
+For a guided demonstration of the agent protocol, run
+`python3 examples/audition.py`.
 
 [moon.ti](examples/moon.ti) fits on the back of a ticket.
 
@@ -78,9 +82,10 @@ value at steps 0 through 15. A broken definition anywhere rejects a build.
 
 ## Scope
 
-Working today on the development phone: a standalone front end, finite
-interpreter, immutable Rust library snapshots, JSON CLI and local stdio service.
+The standalone front end, finite interpreter, immutable Rust snapshots,
+JSON CLI and local stdio service have been tested on Android in Termux.
 The compiler reparses and schedules whole files. It selectively reuses value
 tables. Native guest code, guest functions, built-in audio rendering, model
 integration, formal proofs and on-disk Titan query caches are future work.
-This is a local research project with publishing disabled in Cargo.
+This is an experimental source repository. Cargo publishing is disabled.
+No project license has been selected.
