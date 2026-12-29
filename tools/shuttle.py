@@ -72,8 +72,12 @@ def parse(files, threads):
     return dict(zip(files, json.loads(proc.stdout), strict=True))
 
 
-def index(snap, threads):
-    files = {k: v for k, v in snap.tree.items() if k.endswith(".rs")}
+def index(snap, threads, requested=None):
+    # Pin the entire tree but parse only the requested files on the hot path.
+    def needed(path):
+        return requested is None or any(k.startswith(path + "#") for k in requested)
+
+    files = {k: v for k, v in snap.tree.items() if k.endswith(".rs") and needed(k)}
     parsed = parse(files, threads)
     chunks = {}
     for path, rows in parsed.items():
@@ -209,6 +213,45 @@ def run_plan(snap, chunks, plan, threads, mode, jobs, warm=False):
     return report
 
 
+def dispatch(snap, chunks, keys):
+    """One independent plan per item. Workers do not share a writable file."""
+    require(1 <= len(keys) <= 64 and len(set(keys)) == len(keys), "choose 1..64 distinct items")
+    items = [packet(snap, chunks, key) for key in keys]
+    require(all(len(item["source"].encode()) <= 65536 for item in items), "item exceeds 64 KiB")
+    out = Path(tempfile.mkdtemp(prefix="rusty-items-"))
+    files = {}
+    for i, item in enumerate(items):
+        change = dict(id=f"p{i:02}", chunk=item["chunk"], source=item["source"], reads=[])
+        path = out / f"p{i:02}.json"
+        path.write_text(json.dumps(dict(v=1, base=snap.base, changes=[change]),
+                                   ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        files[change["chunk"]] = str(path)
+    return dict(v=1, base=snap.base, out=str(out), files=files)
+
+
+def load_plans(paths, base):
+    require(len(paths) <= 64, "at most 64 plans")
+    require(sum(p.stat().st_size for p in paths) <= 8 * MIB, "plans exceed 8 MiB")
+    combined = []
+    keys = set()
+    for path in paths:
+        obj = json.loads(path.read_bytes())
+        require(type(obj) is dict and set(obj) == {"v", "base", "changes"}
+                and type(obj["v"]) is int and obj["v"] == 1, f"{path}: invalid plan")
+        require(obj["base"] == base, f"{path}: stale base")
+        changes = obj["changes"]
+        require(type(changes) is list and 1 <= len(changes) <= 64, "expected 1..64 changes")
+        for change in changes:
+            require(type(change) is dict and type(change.get("chunk")) is str
+                    and type(change.get("reads")) is list and len(change["reads"]) <= 64
+                    and all(type(k) is str for k in change["reads"]), "invalid change")
+            keys.add(change["chunk"])
+            keys.update(change["reads"])
+        combined.extend(changes)
+        require(len(combined) <= 64, "at most 64 changes")
+    return dict(v=1, base=base, changes=combined), keys
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--root", type=Path, default=Path.cwd())
@@ -216,22 +259,25 @@ def main():
     commands = cli.add_subparsers(dest="op", required=True)
     commands.add_parser("index")
     commands.add_parser("show").add_argument("chunk")
-    commands.add_parser("preview").add_argument("plan", type=Path)
+    commands.add_parser("dispatch").add_argument("chunks", nargs="+")
+    commands.add_parser("preview").add_argument("plans", type=Path, nargs="+")
     test = commands.add_parser("verify", help="execute trusted code in private copies")
-    test.add_argument("plan", type=Path)
+    test.add_argument("plans", type=Path, nargs="+")
     test.add_argument("--jobs", type=int, choices=range(1, 5), default=2)
     test.add_argument("--warm", action="store_true", help="keep per-worker dependency artifacts")
     test.add_argument("--mode", choices=["each", "joined"], default="each")
     args = cli.parse_args()
     snap = snapshot(args.root)
-    chunks = index(snap, args.threads)
     if args.op == "index":
-        return dict(v=1, base=snap.base, chunks=chunks)
+        return dict(v=1, base=snap.base, chunks=index(snap, args.threads))
     if args.op == "show":
-        return packet(snap, chunks, args.chunk)
-    require(args.plan.stat().st_size <= 8 * MIB, "plan exceeds 8 MiB")
-    return run_plan(snap, chunks, json.loads(args.plan.read_bytes()), args.threads,
-                    getattr(args, "mode", "preview"), getattr(args, "jobs", 1), getattr(args, "warm", False))
+        return packet(snap, index(snap, args.threads, [args.chunk]), args.chunk)
+    if args.op == "dispatch":
+        return dispatch(snap, index(snap, args.threads, args.chunks), args.chunks)
+    plan, keys = load_plans(args.plans, snap.base)
+    return run_plan(snap, index(snap, args.threads, keys), plan, args.threads,
+                    getattr(args, "mode", "preview"), getattr(args, "jobs", 1),
+                    getattr(args, "warm", False))
 
 
 if __name__ == "__main__":

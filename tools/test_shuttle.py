@@ -1,4 +1,5 @@
 """Use real Git and Cargo to check the coordinator and its failure modes."""
+import json
 from pathlib import Path
 import subprocess
 import tempfile
@@ -88,6 +89,23 @@ class Coordination(unittest.TestCase):
             report = self.check("joined")
         self.assertTrue(report["stale"])
         self.assertFalse(report["ok"])
+
+    def test_independent_packets_roundtrip_and_reject_stale_peer(self):
+        keys = [e["chunk"] for e in self.plan["changes"]]
+        work = shuttle.dispatch(self.snap, self.chunks, keys)
+        paths = [Path(work["files"][key]) for key in keys]
+        for path, change in zip(paths, self.plan["changes"], strict=True):
+            item = json.loads(path.read_bytes())
+            item["changes"][0]["source"] = change["source"]
+            path.write_text(json.dumps(item))
+        plan, requested = shuttle.load_plans(paths, self.snap.base)
+        focused = shuttle.index(self.snap, 4, requested)
+        result = shuttle.run_plan(self.snap, focused, plan, 4, "preview", 1)
+        self.assertEqual(result["changed_files"], self.check()["changed_files"])
+        item["base"] = "stale"
+        paths[1].write_text(json.dumps(item))
+        with self.assertRaisesRegex(ValueError, "stale"):
+            shuttle.load_plans(paths, self.snap.base)
 
     def test_busy_dependency_slot_falls_back_without_waiting(self):
         import verify_pool
