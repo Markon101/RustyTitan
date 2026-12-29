@@ -1,0 +1,1641 @@
+{
+  "start": {
+    "date": "2026-12-28T21:11:52.603078-05:00",
+    "parent": {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "17244 kB",
+      "VmHWM": "17244 kB"
+    },
+    "mem_available": "MemAvailable:    3889276 kB",
+    "zone0": [
+      "aoss-0",
+      "42400"
+    ]
+  },
+  "arch": "aarch64",
+  "kernel": "17",
+  "python": "3.14.11",
+  "n": 24,
+  "commit": "fdce7603afe730186165a86a9e50dbdd2978037c",
+  "dirty": false,
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25) (built from a source tarball)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: aarch64-linux-android\nrelease: 1.100.1\nLLVM version: 21.1.8\n",
+  "sha256": {
+    "target/release/titan": "a69437de3a98e8e6f2682fc7e3375c2a018e580e8fd2c71ed045732e0d281607",
+    "target/release/examples/fireflies": "bde1d5faf62e460d2bb91795a42d7896f6906064cf567beb9df1637498126b54",
+    "examples/moon.ti": "6b700ab0fb7c65da34f97bd391ab5653b8edd0695f1905f7e3e385ebdd27c78d"
+  },
+  "spawn_ns": [
+    6898386,
+    6079687,
+    6210989,
+    5348906,
+    5174895,
+    8630313,
+    5138906,
+    7878489,
+    5467604,
+    5982708,
+    5535468,
+    5811875,
+    5473593,
+    5587656,
+    6332865,
+    7008021,
+    6669843,
+    6825573,
+    8935938,
+    8175469,
+    7361614,
+    6923750,
+    9452500,
+    8710781
+  ],
+  "server_samples": [
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 0,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 0,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 0,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3472 kB",
+      "VmHWM": "3472 kB"
+    }
+  ],
+  "roundtrip_ns": {
+    "run": [
+      150052,
+      40313,
+      23958,
+      19531,
+      21719,
+      112656,
+      38906,
+      33438,
+      32709,
+      27969,
+      31042,
+      26510,
+      28073,
+      26093,
+      27031,
+      27084,
+      29479,
+      25938,
+      26927,
+      26614,
+      26093,
+      59480,
+      41198,
+      36667
+    ],
+    "try": [
+      98386,
+      103750,
+      44167,
+      42188,
+      35729,
+      44219,
+      70157,
+      69219,
+      61562,
+      54219,
+      50261,
+      51042,
+      50469,
+      49948,
+      49583,
+      54219,
+      50260,
+      51041,
+      49791,
+      51719,
+      48438,
+      64375,
+      75468,
+      79375
+    ]
+  },
+  "wire_bytes": {
+    "run": [
+      20,
+      202
+    ],
+    "try": [
+      234,
+      401
+    ]
+  },
+  "rust_samples": [
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "24 kB",
+      "VmHWM": "24 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3280 kB",
+      "VmHWM": "3280 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3380 kB",
+      "VmHWM": "3380 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3828 kB",
+      "VmHWM": "3828 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3836 kB",
+      "VmHWM": "3836 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 0,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3840 kB",
+      "VmHWM": "3840 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 0,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 0,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 0,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 0,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 0,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 1,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 0,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 5,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    },
+    {
+      "cpu": 4,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "3916 kB",
+      "VmHWM": "3916 kB"
+    }
+  ],
+  "first_server_ns": 6626094,
+  "rust": [
+    {
+      "batch": 16,
+      "cached_ns": [
+        227500,
+        206719,
+        206719,
+        207187,
+        206875,
+        207291,
+        207188,
+        207344,
+        207083,
+        206667,
+        206406,
+        206823,
+        206563,
+        207656,
+        206771,
+        207031,
+        206355,
+        215521,
+        207032,
+        206875,
+        206458,
+        207188,
+        206875,
+        207032
+      ],
+      "changed_count": 0,
+      "definitions": 5,
+      "edited": [
+        "period"
+      ],
+      "fresh_ns": [
+        238594,
+        237188,
+        237396,
+        237396,
+        237812,
+        236980,
+        238594,
+        237969,
+        259167,
+        237969,
+        237708,
+        237500,
+        237969,
+        237500,
+        238230,
+        237604,
+        242083,
+        240156,
+        240104,
+        237187,
+        238073,
+        237344,
+        238438,
+        237812
+      ],
+      "label": "twins",
+      "reused": 4,
+      "witness": null
+    },
+    {
+      "batch": 16,
+      "cached_ns": [
+        252708,
+        251719,
+        282708,
+        251563,
+        250833,
+        252031,
+        251823,
+        300782,
+        250677,
+        279219,
+        251250,
+        251042,
+        251250,
+        251562,
+        250990,
+        251250,
+        250625,
+        275261,
+        250937,
+        251667,
+        251354,
+        251875,
+        251302,
+        251459
+      ],
+      "changed_count": 4,
+      "definitions": 5,
+      "edited": [
+        "period"
+      ],
+      "fresh_ns": [
+        253698,
+        253021,
+        253802,
+        253437,
+        253907,
+        253750,
+        254011,
+        254062,
+        253438,
+        253282,
+        253125,
+        253125,
+        253750,
+        253281,
+        253646,
+        253490,
+        254323,
+        254218,
+        253645,
+        253281,
+        253906,
+        253490,
+        253750,
+        253437
+      ],
+      "label": "waltz",
+      "reused": 1,
+      "witness": {
+        "after": true,
+        "before": false,
+        "step": 3
+      }
+    },
+    {
+      "batch": 16,
+      "cached_ns": [
+        9619531,
+        4249635,
+        6695937,
+        4346667,
+        4412760,
+        5494375,
+        7268125,
+        9567240,
+        9109062,
+        9537135,
+        9546719,
+        8564219,
+        8088437,
+        5154843,
+        9390208,
+        6471563,
+        8404323,
+        4282292,
+        5581406,
+        9576614,
+        9567187,
+        4235260,
+        4193021,
+        6205938
+      ],
+      "changed_count": 1,
+      "definitions": 128,
+      "edited": [
+        "main"
+      ],
+      "fresh_ns": [
+        12493854,
+        9111406,
+        6875416,
+        5800781,
+        6252291,
+        9256146,
+        7303906,
+        9255260,
+        12493125,
+        12449479,
+        12458802,
+        10478281,
+        13622031,
+        9117448,
+        12553593,
+        10544844,
+        11270781,
+        6758906,
+        10605937,
+        12401562,
+        7957395,
+        7136875,
+        9091407,
+        7403645
+      ],
+      "label": "tail",
+      "reused": 127,
+      "witness": {
+        "after": 127,
+        "before": 126,
+        "step": 0
+      }
+    },
+    {
+      "batch": 16,
+      "cached_ns": [
+        14529062,
+        8577031,
+        12995000,
+        15294114,
+        13311563,
+        14005104,
+        12510990,
+        9163854,
+        13072657,
+        9234167,
+        8997708,
+        7157031,
+        7580000,
+        15968490,
+        15606406,
+        15931615,
+        15926562,
+        16198281,
+        15923438,
+        9536354,
+        7537864,
+        15877500,
+        15903906,
+        7466666
+      ],
+      "changed_count": 128,
+      "definitions": 128,
+      "edited": [
+        "x0"
+      ],
+      "fresh_ns": [
+        11615000,
+        12217083,
+        12900625,
+        13988125,
+        13036094,
+        15746458,
+        10446094,
+        8637917,
+        15226770,
+        12853594,
+        9826771,
+        8271563,
+        9607865,
+        15061042,
+        15161615,
+        14717969,
+        15108438,
+        15127969,
+        15136406,
+        10891666,
+        8992187,
+        14067083,
+        13649375,
+        8104896
+      ],
+      "label": "root",
+      "reused": 0,
+      "witness": {
+        "after": 127,
+        "before": 126,
+        "step": 0
+      }
+    }
+  ],
+  "end": {
+    "date": "2026-12-28T21:11:53.933573-05:00",
+    "parent": {
+      "cpu": 0,
+      "cgroups": [
+        "4:cpuset:/moderate",
+        "2:cpu:/background"
+      ],
+      "Cpus_allowed_list": "0-1,4-5",
+      "VmRSS": "18324 kB",
+      "VmHWM": "18744 kB"
+    },
+    "mem_available": "MemAvailable:    3878720 kB",
+    "zone0": [
+      "aoss-0",
+      "42800"
+    ]
+  }
+}

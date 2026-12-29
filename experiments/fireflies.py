@@ -2,6 +2,7 @@
 import datetime
 import hashlib
 import json
+import os
 import platform
 from pathlib import Path
 import subprocess
@@ -51,7 +52,7 @@ def validate(reply):
 
 def collect():
     report = {
-        "start": environment(), "arch": platform.machine(), "kernel": platform.release(),
+        "start": environment(), "arch": platform.machine(), "kernel": os.uname().release, "platform_release": platform.release(),
         "python": platform.python_version(), "n": N,
         "commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
         "dirty": bool(subprocess.check_output(["git", "status", "--porcelain"])),
