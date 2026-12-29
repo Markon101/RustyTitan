@@ -41,13 +41,14 @@ pub(crate) fn schedule(graph: &Graph) -> Result<Vec<&str>, Diagnostic> {
         // A blocked node need not itself be in the cycle. Follow unresolved
         // edges until a node repeats to avoid blaming an innocent consumer.
         let mut path = Vec::new();
+        let mut positions = BTreeMap::new();
         let mut name = *pending
             .iter()
             .find(|(_, n)| **n > 0)
             .expect("blocked nodes remain")
             .0;
         loop {
-            if let Some(index) = path.iter().position(|&n| n == name) {
+            if let Some(index) = positions.insert(name, path.len()) {
                 path.push(name);
                 return Err(graph[name].span.error("cycle", path[index..].join(" -> ")));
             }

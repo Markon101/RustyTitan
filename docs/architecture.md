@@ -56,7 +56,7 @@ The handwritten rhythm oracle and independent CLI checks address different risks
 Both revisions fit in memory. For V bindings and E unique edges, parsing
 scans text and builds ordered maps. Normal scheduling and impact propagation
 use approximately O((V + E) log V) ordered operations with bounded names.
-The cycle diagnostic's linear path search per hop can be quadratic on failure.
+The cycle diagnostic keeps an ordered map of first visits to avoid rescanning the path.
 Tables cost O(16V) tagged values. A trial still hashes the text, parses every
 line, validates edges, checks inputs, constructs a second snapshot, computes
 ordered differences and drops that snapshot. Copying a table also costs work.

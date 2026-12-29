@@ -218,7 +218,12 @@ impl Program {
 
     fn compare(&self, source: &str, cache: Option<&Self>) -> Result<Trial, Diagnostic> {
         let (next, evaluated) = Self::build(source, cache)?;
-        let names = self.graph.keys().chain(next.graph.keys());
+        // Common bindings need a single structural and table comparison.
+        let added = next
+            .graph
+            .keys()
+            .filter(|name| !self.graph.contains_key(*name));
+        let names = self.graph.keys().chain(added);
         let mut edited = BTreeSet::new();
         let mut changed = BTreeSet::new();
         for name in names {
