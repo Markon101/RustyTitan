@@ -1,0 +1,6 @@
+# Moon boots on a four-beat grid
+period = 2 + 2
+phase = step % period
+kick = phase == 0
+lantern = step < 8
+main = kick
